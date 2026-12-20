@@ -3,8 +3,8 @@ import { Gsap, useGsapReducedMotion, useGsapScroll, useGsapTransform } from '../
 import { Terminal, Code2, Database, Cpu, Download, ArrowUpRight } from 'lucide-react';
 
 // Shared Intl formatter — created once, reused on every tick
-const jakartaFormatter = new Intl.DateTimeFormat('en-US', {
-  timeZone: 'Asia/Jakarta',
+const manilaFormatter = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'Asia/Manila',
   hour: '2-digit',
   minute: '2-digit',
   second: '2-digit',
@@ -19,7 +19,7 @@ const LocationTimeBadge = () => {
   useEffect(() => {
     const update = () => {
       if (timeRef.current) {
-        timeRef.current.textContent = jakartaFormatter.format(new Date());
+        timeRef.current.textContent = manilaFormatter.format(new Date());
       }
     };
     update();
@@ -35,7 +35,9 @@ const LocationTimeBadge = () => {
       <div className="w-[1px] h-3 bg-black/15" />
       <div className="flex items-center gap-1.5 tabular-nums">
         <span className="text-black/40 hidden sm:inline">LOCAL:</span>
-        <span ref={timeRef} className="font-bold text-black/70" />
+        <span ref={timeRef} className="font-bold text-black/70">
+          {manilaFormatter.format(new Date())}
+        </span>
       </div>
     </div>
   );
@@ -278,8 +280,6 @@ const HeroSection = memo(function HeroSection({ isRevealed = true }) {
             View Projects <ArrowUpRight size={16} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </button>
         </Gsap.div>
-
-
 
         </Gsap.div>
 
