@@ -325,9 +325,9 @@ export default function ProjectGallery({ onOpenProject }) {
               role="button"
               tabIndex={0}
               onKeyDown={(e) => { if (e.key === "Enter") onOpenProject?.(project); }}
-              className="project-card group relative w-[80vw] shrink-0 snap-center overflow-hidden rounded-lg border border-white/10 bg-neutral-950 cursor-pointer active:scale-[0.98] transition-transform"
+              className="project-card group relative left-3 mx-auto w-[80vw] shrink-0 snap-center overflow-hidden rounded-lg border border-white/10 bg-neutral-950 cursor-pointer active:scale-[0.98] transition-transform"
               data-project-index={index}
-              style={{ WebkitTapHighlightColor: 'transparent', aspectRatio: '3/4' }}
+              style={{ WebkitTapHighlightColor: 'transparent', aspectRatio: '1366/620' }}
             >
               {/* Image */}
               <div className="absolute inset-0 overflow-hidden">
@@ -345,7 +345,7 @@ export default function ProjectGallery({ onOpenProject }) {
                     alt={project.title}
                     loading={index === 0 ? "eager" : "lazy"}
                     decoding="async"
-                    className="h-full w-full object-cover opacity-70 grayscale-[30%]"
+                    className="h-full w-full object-contain opacity-70 grayscale-[30%]"
                     style={{ imageRendering: "auto" }}
                   />
                 </picture>
@@ -439,7 +439,7 @@ export default function ProjectGallery({ onOpenProject }) {
               onKeyDown={(e) => {
                 if (e.key === "Enter") onOpenProject?.(project);
               }}
-              className="project-card group relative h-[70vh] w-[45vw] shrink-0 overflow-hidden rounded-[4px] border border-white/10 bg-neutral-900 transition-all duration-500 hover:border-lime-400/50 hover:shadow-[0_0_40px_rgba(163,230,53,0.1)] active:scale-[0.98] cursor-pointer"
+              className="project-card group relative aspect-[1366/620] w-[60vw] shrink-0 overflow-hidden rounded-[4px] border border-white/10 bg-neutral-900 transition-all duration-500 hover:border-lime-400/50 hover:shadow-[0_0_40px_rgba(163,230,53,0.1)] active:scale-[0.98] cursor-pointer"
               data-project-index={index}
               style={{ WebkitTapHighlightColor: 'transparent' }}
             >
@@ -465,7 +465,7 @@ export default function ProjectGallery({ onOpenProject }) {
                     alt={project.title}
                     loading={index === 0 ? "eager" : "lazy"}
                     decoding="async"
-                    className="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-80 group-hover:opacity-100 grayscale-[50%] group-hover:grayscale-0 will-change-transform"
+                    className="h-full w-full object-contain transition-transform duration-1000 group-hover:scale-105 opacity-80 group-hover:opacity-100 grayscale-[50%] group-hover:grayscale-0 will-change-transform"
                     style={{ imageRendering: "auto" }}
                   />
                 </picture>

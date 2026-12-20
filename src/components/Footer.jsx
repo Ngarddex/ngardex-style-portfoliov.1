@@ -124,9 +124,9 @@ const Footer = memo(function Footer() {
               <span className="font-mono text-[10px] text-white/30 uppercase tracking-[0.18em] md:tracking-[0.24em] mb-4 border-l-2 border-lime-400 pl-3">Networks</span>
 
               {[
-                { label: 'Email', href: 'https://mail.google.com/mail/?view=cm&fs=1&to=firdauskhotibulzickrian@gmail.com', icon: Mail },
-                { label: 'GitHub', href: 'https://github.com/zickrian', icon: Github },
-                { label: 'LinkedIn', href: 'https://www.linkedin.com/in/firdauskhotibulzickrian/', icon: Linkedin },
+                { label: 'Email', href: 'https://mail.google.com/mail/?view=cm&fs=1&to=dongardsmabao@gmail.com', icon: Mail },
+                { label: 'GitHub', href: 'https://github.com/Ngarddex', icon: Github },
+                { label: 'LinkedIn', href: 'https://www.linkedin.com/in/dongards-mabao-6145ba457', icon: Linkedin },
               ].map((link) => (
                 <a
                   key={link.label}
@@ -142,28 +142,6 @@ const Footer = memo(function Footer() {
                   <ArrowUpRight size={14} className="text-white/20 group-hover:text-black transition-colors" />
                 </a>
               ))}
-
-              {/* Discord Profile Link */}
-              <a
-                href="https://discord.com/users/zickrian"
-                target="_blank"
-                rel="noreferrer"
-                className="group flex items-center justify-between border border-white/10 bg-[#111111] hover:bg-lime-400 hover:border-lime-400 transition-colors duration-300 p-3 mt-1"
-                title="Open Discord profile"
-              >
-                <div className="flex items-center gap-3">
-                  <DiscordIcon className="text-white/40 group-hover:text-black transition-colors" size={16} />
-                  <div className="flex flex-col items-start gap-1">
-                    <span className="font-mono text-xs md:text-sm font-bold uppercase tracking-[0.14em] md:tracking-[0.2em] leading-none transition-colors text-white/80 group-hover:text-black">
-                      Discord
-                    </span>
-                    <span className="font-mono text-[9px] lowercase leading-none transition-colors text-white/40 group-hover:text-black/60">
-                      @zickrian
-                    </span>
-                  </div>
-                </div>
-                <ArrowUpRight size={14} className="text-white/20 group-hover:text-black transition-colors" />
-              </a>
             </div>
 
           </div>
@@ -183,7 +161,7 @@ const Footer = memo(function Footer() {
           </div>
 
           <div className="font-mono text-[10px] md:text-xs text-white/40 uppercase tracking-[0.14em] md:tracking-[0.2em] text-center md:text-right">
-            &copy; {new Date().getFullYear()} ZICKRIAN. ALL RIGHTS RESERVED.
+            &copy; {new Date().getFullYear()} DONGARDS MABAO. ALL RIGHTS RESERVED.
           </div>
         </div>
 

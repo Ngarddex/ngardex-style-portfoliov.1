@@ -1,3 +1,4 @@
+import ScreensGallery from "./ScreensGallery";
 import { Gsap } from "../../utils/gsapAnimate";
 import { ArrowUpRight, Github, Globe } from "lucide-react";
 
@@ -110,7 +111,7 @@ export default function ProjectCaseLayout({
               transition={{ duration: 0.65, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               className="max-w-5xl mx-auto border border-black/5 p-2 bg-white rounded-lg shadow-sm"
             >
-              <div className="w-full bg-neutral-100/50 rounded-[4px] overflow-hidden aspect-video relative flex items-center justify-center border border-black/5">
+              <div className="w-full bg-neutral-100/50 rounded-[4px] overflow-hidden aspect-[2/1] relative flex items-center justify-center border border-black/5">
                 <img
                   src={cloudinarySrc(project.heroImg, 1200)}
                   srcSet={[
@@ -122,13 +123,14 @@ export default function ProjectCaseLayout({
                   alt={project.title}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-contain"
+                  className="w-full h-full object-cover object-top"
                 />
               </div>
             </Gsap.div>
           </section>
         )}
 
+                <ScreensGallery screens={project.screens} />
         <section className="max-w-5xl mx-auto px-6 md:px-10 pb-24">
 
           {/* Custom Section Block */}

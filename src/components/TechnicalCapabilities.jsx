@@ -3,13 +3,13 @@ import { Gsap, useGsapInView } from '../utils/gsapAnimate';
 import { Cpu, Network, Eye, MessageSquare, Infinity, BarChart2, MonitorSmartphone } from 'lucide-react';
 
 const CAPABILITIES = [
-  { title: 'Machine Learning', desc: 'Predictive modeling, regression, and algorithmic classification built for scale.', icon: BarChart2 },
-  { title: 'Deep Learning', desc: 'Neural architectures for complex pattern recognition and high-accuracy deployments.', icon: Network },
-  { title: 'Computer Vision', desc: 'Image processing, real-time object detection, and robust spatial analytics.', icon: Eye },
-  { title: 'NLP & GenAI', desc: 'Large language models, semantic analysis, and human-like conversational AI.', icon: MessageSquare },
-  { title: 'MLOps', desc: 'End-to-end model deployment frameworks, continuous monitoring, and automation.', icon: Infinity },
-  { title: 'Data Analysis', desc: 'Advanced statistical modeling, big data wrangling, and actionable visualizations.', icon: Cpu },
-  { title: 'Web Engineering', desc: 'Scalable full-stack systems with ultra-responsive, accessible interfaces.', icon: MonitorSmartphone },
+  { title: 'Web Development', desc: 'Responsive websites built with HTML, CSS, JavaScript and React.', icon: MonitorSmartphone },
+  { title: 'App Development', desc: 'Practical apps that solve real problems for local communities.', icon: Cpu },
+  { title: 'Responsive Design', desc: 'Layouts that work well on phones, tablets and computers.', icon: Eye },
+  { title: 'UI Implementation', desc: 'Turning designs into clean, usable interfaces.', icon: MessageSquare },
+  { title: 'Frontend Frameworks', desc: 'Building interactive pages with React and Tailwind CSS.', icon: Network },
+  { title: 'Version Control', desc: 'Managing and sharing code with Git and GitHub.', icon: Infinity },
+  { title: 'Problem Solving', desc: 'Breaking real needs into simple, working features.', icon: BarChart2 },
 ];
 
 const TechnicalCapabilities = memo(function TechnicalCapabilities() {

@@ -18,6 +18,8 @@ import {
     SiGreensock,
     SiJavascript,
     SiHtml5,
+    SiCss3,
+    SiGithub,
     SiFastapi,
     SiExpress,
     SiPostgresql,
@@ -34,55 +36,22 @@ import { Bot, BrainCircuit, Workflow, Globe, Cloud } from "lucide-react";
 
 const stackCategories = [
     {
-        title: "AI & Machine Learning",
-        description: "Intelligent systems & models",
-        skills: [
-            { name: "Python", icon: SiPython },
-            { name: "TensorFlow", icon: SiTensorflow },
-            { name: "PyTorch", icon: SiPytorch },
-            { name: "Keras", icon: SiKeras },
-            { name: "Scikit-Learn", icon: SiScikitlearn },
-            { name: "OpenCV", icon: SiOpencv },
-            { name: "Streamlit", icon: SiStreamlit },
-            { name: "Numpy", icon: SiNumpy },
-            { name: "Pandas", icon: SiPandas },
-            { name: "RAG", icon: BrainCircuit },
-            { name: "LLM", icon: Bot },
-        ]
-    },
-    {
         title: "Frontend Eng.",
         description: "Interactive web interfaces",
         skills: [
-            { name: "React", icon: SiReact },
-            { name: "Next.js", icon: SiNextdotjs },
-            { name: "Tailwind CSS", icon: SiTailwindcss },
-            { name: "GSAP", icon: SiGreensock },
+            { name: "HTML", icon: SiHtml5 },
+            { name: "CSS", icon: SiCss3 },
             { name: "JavaScript", icon: SiJavascript },
-            { name: "HTML/CSS", icon: SiHtml5 },
+            { name: "React", icon: SiReact },
+            { name: "Tailwind CSS", icon: SiTailwindcss },
         ]
     },
     {
-        title: "Backend & API",
-        description: "Scalable server architectures",
+        title: "Tools",
+        description: "Version control & workflow",
         skills: [
-            { name: "FastAPI", icon: SiFastapi },
-            { name: "ExpressJS", icon: SiExpress },
-            { name: "PostgreSQL", icon: SiPostgresql },
-            { name: "MySQL", icon: SiMysql },
-            { name: "Supabase", icon: SiSupabase },
-            { name: "REST APIs", icon: Globe },
-        ]
-    },
-    {
-        title: "DevOps & Cloud",
-        description: "Infrastructure & deployment",
-        skills: [
-            { name: "Docker", icon: SiDocker },
-            { name: "Microsoft Azure", icon: Cloud },
-            { name: "MLOps", icon: Workflow },
             { name: "Git", icon: SiGit },
-            { name: "Linux", icon: SiLinux },
+            { name: "GitHub", icon: SiGithub },
         ]
     }
 ];
@@ -133,7 +102,7 @@ const TechStack = () => {
                             className="mt-6 md:mt-8 font-sans text-sm md:text-base text-white/55 leading-7 md:leading-8 max-w-sm"
                         >
                             <p>
-                                An ecosystem of tools and architectures mastered for building scalable, intelligent, and high-performance digital solutions. Full engineering proficiency.
+                                The tools I use to build clean, responsive websites and apps.
                             </p>
                         </Gsap.div>
                     </div>

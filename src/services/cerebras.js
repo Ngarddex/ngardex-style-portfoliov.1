@@ -17,12 +17,12 @@ import { generateSystemPrompt, buildScopedContext } from './aiContext';
 // and SECURITY.md for a recommended architecture and a proxy example.
 // ─────────────────────────────────────────────────────────────────
 const API_KEY = (
-    import.meta.env.VITE_CEREBRAS_API_KEY ||
-    import.meta.env.REACT_APP_CEREBRAS_API_KEY ||
+    import.meta.env.VITE_GROQ_API_KEY ||
+    import.meta.env.REACT_APP_GROQ_API_KEY ||
     ''
 ).trim();
 
-const CEREBRAS_CHAT_COMPLETIONS_URL = 'https://api.cerebras.ai/v1/chat/completions';
+const CEREBRAS_CHAT_COMPLETIONS_URL = 'https://api.groq.com/openai/v1/chat/completions';
 
 // Error classification for granular UI feedback
 const classifyError = (error) => {
@@ -126,7 +126,7 @@ export async function* streamCerebras(messages) {
             },
             body: JSON.stringify({
                 messages: conversation,
-                model: "gpt-oss-120b",
+                model: "openai/gpt-oss-20b",
                 max_tokens: 1024,
                 temperature: 0.35,
                 stream: true,

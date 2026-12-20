@@ -1,13 +1,10 @@
 import { memo } from 'react';
 
 const skills = [
-  'Machine Learning',
-  'Deep Learning',
-  'Computer Vision',
-  'Natural Language Processing (NLP)',
-  'Machine Learning Operations (MLOps)',
-  'Data Analysis',
   'Web Development',
+  'App Development',
+  'Responsive Design',
+  'UI Implementation',
 ];
 
 const MarqueeBanner = memo(function MarqueeBanner() {
